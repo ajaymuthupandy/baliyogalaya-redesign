@@ -1,0 +1,67 @@
+{
+  "site": "baliyogalaya",
+  "originalUrl": "https://baliyogalaya.com",
+  "originalDomain": "baliyogalaya.com",
+  "siteType": "single-page",
+  "industry": "yoga teacher training school, Ubud",
+  "fonts": {
+    "logoFont": "Poppins",
+    "allowed": [
+      "Poppins"
+    ],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": [
+      "#0b0b0b",
+      "#f2f2f2"
+    ],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": true,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "Dark Luxury",
+    "supporting": [
+      "Parallax Layering",
+      "Bento Grid"
+    ],
+    "layout": [
+      "One-Page Scrolling Design",
+      "Full-Bleed Image Design"
+    ],
+    "interaction": [
+      "Scroll-Triggered Animation Design",
+      "3D tilt cards",
+      "Micro-interaction-Driven UI"
+    ]
+  },
+  "notes": [
+    "Logo is live text in Poppins 600; original palette is monochrome black / #f2f2f2 / #c2bebe.",
+    "2026-12-09: user asked for the Retreats slider to run through every slide on scroll before moving to the next section -> pinned scroll-driven slider on desktop (#retreats only)."
+  ]
+}
